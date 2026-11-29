@@ -31,6 +31,14 @@ file, Save and Deploy, then under Test enable testing and try saying
 "Next bin collection".
 
 If there's an error go back to Code and check under CloudWatch Logs.
+
+If you have Alexa Plus, you MUST say "Alexa, run Next Bin Collection"
+or "Alexa, open Next Bin Collection", not just "Alexa, next bin
+collection" (the latter will likely result in Alexa Plus giving you a
+lecture about how to look it up yourself).  Even if you set up a
+Routine in the Alexa app that maps "next bin collection" to "run next
+bin collection", it works only intermittently (tested in UK Alexa Plus
+trial period for Dot2/3 devices Nov 2026).
 """
 
 UPRN = "TODO: SET THIS" # (do not check into any public repository: it identifies your exact home address)

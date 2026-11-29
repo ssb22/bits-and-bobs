@@ -33,6 +33,14 @@ file, Save and Deploy, then under Test enable testing and try saying
 "open Next Bus".
 
 If there's an error go back to Code and check under CloudWatch Logs.
+
+If you have Alexa Plus, you MUST say "Alexa, run Next Bus" or
+"Alexa, open Next Bus", not just "Alexa, Next Bus" (the latter will
+try to use the Alexa Plus public transport function, which might or
+might not work).  Even if you set up a Routine in the Alexa app that
+maps "next bus" to "run next bus", it works only intermittently,
+and sometimes even the instruction "open Next Bus" fails
+(tested in UK Alexa Plus trial period for Dot2/3 devices Nov 2026).
 """
 
 busStopCode = "TODO: SET THIS"
