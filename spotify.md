@@ -42,6 +42,7 @@ The above is based on my experience and is not legal advice.
 
 Copyright and Trademarks:
 All material © Silas S. Brown unless otherwise stated.
+Alexa is a trademark of Amazon.com, Inc. or its affiliates.
 Amazon Echo Dot is a trademark of Amazon Technologies, Inc.
 Android is a trademark of Google LLC.
 AWS is a trademark of Amazon Web Services, Inc.

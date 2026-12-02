@@ -1753,6 +1753,7 @@ The above CDs have various copyright holders; I merely assembled the listing and
 
 Copyright and Trademarks:
 All material © Silas S. Brown unless otherwise stated.
+Alexa is a trademark of Amazon.com, Inc. or its affiliates.
 Naxos is a trademark of Naxos Ltd.
 Raspberry Pi is a trademark of the Raspberry Pi Foundation.
 Spotify is a trademark of Spotify Ltd.
